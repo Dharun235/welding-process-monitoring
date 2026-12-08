@@ -7,7 +7,13 @@ The project combines computer-vision feature extraction with time-series modelin
 1. **Image analysis** extracts geometric, arc, weld-pool, droplet, spatter, and anomaly features from welding videos.
 2. **Predictive modeling** aligns those features with electrical/process measurements and evaluates statistical, machine-learning, and deep-learning models.
 
-**Thesis report:** [MasterThesisReport.pdf](https://github.com/Dharun235/dharun.github.io/blob/main/MasterThesisReport.pdf)
+**Thesis report:** [MasterThesisReport.pdf](https://dharun235.github.io/MasterThesisReport.pdf)
+
+<p align="center">
+  <img src="docs/welding-pipeline.gif" width="480"
+       alt="Feature-extraction steps on high-speed welding frames: edges, wire contour and tip, weld pool, arc region, plasma attachment points, and droplet and spatter tracking">
+</p>
+<p align="center"><sub>Feature-extraction steps, reproduced from figures 4.3–4.13 of the thesis report.</sub></p>
 
 ## Repository layout
 
@@ -20,7 +26,7 @@ The project combines computer-vision feature extraction with time-series modelin
 └── README.md
 ```
 
-ESAB experimental data, production images, and process measurements are intentionally excluded from this repository and are not reproduced in this README. The linked thesis report contains the authorized research context, analysis, and results.
+ESAB experimental data, raw footage, and process measurements are intentionally excluded from this repository. The figure above is taken from the published thesis report, which contains the research context, analysis, and results.
 
 ## Research workflow
 
